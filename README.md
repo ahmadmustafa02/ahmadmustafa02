@@ -1,39 +1,37 @@
-<div align="center">
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Ahmad Mustafa · Software Engineer · Full-Stack & AI">
+</p>
 
-# Ahmad Mustafa
+<p align="center">
+  I build production web applications end to end, from React and Next.js frontends to Node.js and PostgreSQL backends,<br>
+  and I build AI systems on top of them: LLM agents, RAG pipelines, and the evaluation and security tooling that makes them reliable.
+</p>
 
-**Software Engineer · Full-Stack & AI**
-
-I build production web applications end to end, from React and Next.js frontends to Node.js and PostgreSQL backends,<br>
-and I build AI systems on top of them: LLM agents, RAG pipelines, and the evaluation and security tooling that makes them reliable.
-
-<br>
-
-<a href="https://ahmadmustafa.me"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/ahmadmustafabutt"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:ahmadmustafabutt.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-
-</div>
+<p align="center">
+  <a href="https://ahmadmustafa.me"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/ahmadmustafabutt"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:ahmadmustafabutt.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
 <br>
 
 ## Experience
 
-<table>
+<table width="100%">
   <tr>
-    <td align="center" width="64"><img src="assets/placentek.png" width="40" alt="Placentek"></td>
-    <td><b>Full-Stack Developer</b><br>Placentek</td>
-    <td>Jul 2026 – Present</td>
+    <td align="center" width="80"><img src="assets/placentek.png" width="44" alt="Placentek"></td>
+    <td><b>Full-Stack Developer</b><br><sub>Placentek</sub></td>
+    <td align="right"><sub>Jul 2026 – Present</sub></td>
   </tr>
   <tr>
-    <td align="center" width="64"><img src="assets/arbisoft.png" width="40" alt="Arbisoft"></td>
-    <td><b>AI-Focused Software Engineering Intern</b><br>Arbisoft</td>
-    <td>Aug 2026 – Oct 2026</td>
+    <td align="center" width="80"><img src="assets/arbisoft.png" width="44" alt="Arbisoft"></td>
+    <td><b>AI-Focused Software Engineering Intern</b><br><sub>Arbisoft</sub></td>
+    <td align="right"><sub>Aug 2026 – Oct 2026</sub></td>
   </tr>
   <tr>
-    <td align="center" width="64"><img src="https://skillicons.dev/icons?i=aws" width="40" alt="AWS"></td>
-    <td><b>AI Lead</b><br>AWS Student Builder Group, COMSATS</td>
-    <td>Sep 2026 – Present</td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=aws" width="44" alt="AWS"></td>
+    <td><b>AI Lead</b><br><sub>AWS Student Builder Group, COMSATS</sub></td>
+    <td align="right"><sub>Sep 2026 – Present</sub></td>
   </tr>
 </table>
 
@@ -41,37 +39,67 @@ and I build AI systems on top of them: LLM agents, RAG pipelines, and the evalua
 
 ## Open Source
 
-Merged contributions to **[Pipedream](https://github.com/PipedreamHQ/pipedream)**, an API integration platform (now part of Workday) with 11k+ stars and 1,000+ integrated apps.
+<table width="100%">
+  <tr>
+    <td align="center" width="80" rowspan="2"><a href="https://github.com/PipedreamHQ/pipedream"><img src="https://github.com/PipedreamHQ.png" width="48" alt="Pipedream"></a></td>
+    <td>
+      <b><a href="https://github.com/PipedreamHQ/pipedream/pull/21505">Migrate Adobe PDF Services extract actions to SDK v4</a></b>&nbsp;
+      <img src="https://img.shields.io/badge/merged-8957E5?style=flat-square&logo=github&logoColor=white" alt="merged"><br>
+      <sub>Fixed text and table extraction that was failing on every call because of a hidden SDK version mismatch. I traced the root cause with the person who reported it and migrated the component to the new SDK.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b><a href="https://github.com/PipedreamHQ/pipedream/pull/21452">Add Jira Download Attachment action</a></b>&nbsp;
+      <img src="https://img.shields.io/badge/merged-8957E5?style=flat-square&logo=github&logoColor=white" alt="merged"><br>
+      <sub>Added a new Jira action, which went through several rounds of maintainer review on security, performance, and documentation before it was merged.</sub>
+    </td>
+  </tr>
+</table>
 
-| Pull request | Impact |
-| :--- | :--- |
-| [**Migrate Adobe PDF Services extract actions to SDK v4**](https://github.com/PipedreamHQ/pipedream/pull/21505) | Fixed text and table extraction that was failing on every call because of a hidden SDK version mismatch. I traced the root cause with the person who reported it and migrated the component to the new SDK. |
-| [**Add Jira Download Attachment action**](https://github.com/PipedreamHQ/pipedream/pull/21452) | Added a new Jira action, which went through several rounds of maintainer review on security, performance, and documentation before it was merged. |
+<sub>Pipedream is an API integration platform, now part of Workday, with 11k+ stars and 1,000+ integrated apps.</sub>
 
-<br>
+<br><br>
 
 ## Featured Projects
 
-### [Warrant](https://github.com/ahmadmustafa02/warrant)
-
-<a href="https://warrant-lab.vercel.app/"><img src="https://img.shields.io/badge/Live_Lab-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Live lab"></a>
-<a href="https://www.npmjs.com/package/@warrant-lab/guard"><img src="https://img.shields.io/badge/npm-@warrant--lab/guard-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm guard"></a>
-<a href="https://www.npmjs.com/package/@warrant-lab/cli"><img src="https://img.shields.io/badge/npm-@warrant--lab/cli-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm cli"></a>
-<a href="https://www.youtube.com/watch?v=OS3QPNc5T-A"><img src="https://img.shields.io/badge/Demo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Demo video"></a>
-
-An open-source security layer that stops AI agents from being hijacked by malicious instructions hidden in the content they process. It attacks the agent in a sandbox to find weaknesses, then strictly controls which actions the agent is allowed to take.
+<table width="100%">
+  <tr>
+    <td width="42%" valign="top">
+      <a href="https://www.youtube.com/watch?v=OS3QPNc5T-A"><img src="https://img.youtube.com/vi/OS3QPNc5T-A/maxresdefault.jpg" width="100%" alt="Warrant demo video"></a>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/ahmadmustafa02/warrant">Warrant</a></h3>
+      <a href="https://warrant-lab.vercel.app/"><img src="https://img.shields.io/badge/Live_Lab-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Live lab"></a>
+      <a href="https://www.npmjs.com/package/@warrant-lab/guard"><img src="https://img.shields.io/badge/npm-guard-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm guard"></a>
+      <a href="https://www.npmjs.com/package/@warrant-lab/cli"><img src="https://img.shields.io/badge/npm-cli-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm cli"></a>
+      <a href="https://www.youtube.com/watch?v=OS3QPNc5T-A"><img src="https://img.shields.io/badge/Demo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Demo video"></a>
+      <p>An open-source security layer that stops AI agents from being hijacked by malicious instructions hidden in the content they process. It attacks the agent in a sandbox to find weaknesses, then strictly controls which actions the agent is allowed to take.</p>
+      <p><b>60 / 60</b> attacks stopped &nbsp;·&nbsp; <b>15 / 15</b> on a held-out set</p>
+    </td>
+  </tr>
+</table>
 
 - Built a CLI proxy and a framework-free TypeScript guard that intercepts every sensitive tool call and enforces permissions taken only from the user's original request.
 - Designed a measured adversarial lab with 60 tuned attacks across six families, 24 benign tasks, and 15 held-out attacks. It reports attack-stop and benign-pass rates together, because either one alone is misleading.
-- **60 / 60 attacks stopped** with the guard on (17 / 60 hijacked with it off), and **15 / 15** on a held-out set that was never used to tune the rules.
+- With the guard off, 17 of 60 attacks hijacked the agent. With it on, all 60 were stopped, and all 15 held-out attacks too, even though they were never used to tune the rules.
 
 `TypeScript` `Node.js` `Next.js` `PostgreSQL` `pnpm monorepo`
 
-### [CodePulse](https://github.com/ahmadmustafa02/CodePulse)
+<br>
 
-<a href="https://getcodepulse.vercel.app/"><img src="https://img.shields.io/badge/Live_App-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Live app"></a>
-
-A production-style GitHub App that reviews pull requests through an event-driven pipeline, defends against prompt injection, and tracks its own review quality with an evaluation harness.
+<table width="100%">
+  <tr>
+    <td width="42%" valign="top">
+      <a href="https://getcodepulse.vercel.app/"><img src="https://github.com/user-attachments/assets/15b137d5-b2fe-43bb-80ae-049112fd7492" width="100%" alt="CodePulse dashboard"></a>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/ahmadmustafa02/CodePulse">CodePulse</a></h3>
+      <a href="https://getcodepulse.vercel.app/"><img src="https://img.shields.io/badge/Live_App-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Live app"></a>
+      <p>A production-style GitHub App that reviews pull requests through an event-driven pipeline, defends against prompt injection, and tracks its own review quality with an evaluation harness.</p>
+    </td>
+  </tr>
+</table>
 
 - Built an async review pipeline on BullMQ and Redis with HMAC-verified webhooks, retry and dead-letter handling, and full data isolation between GitHub App installations.
 - Engineered a prompt-injection gate that runs before the LLM (embeddings with a logistic classifier), plus an adversarial evaluation harness that measures catch rate by attack category on a live security dashboard.
@@ -84,16 +112,26 @@ A production-style GitHub App that reviews pull requests through an event-driven
 
 ## Research
 
-- **[Dependency Vulnerabilities in AI-Agent Pull Requests](https://github.com/ahmadmustafa02/ai-agent-dependency-vulns)**: an empirical study of 17,727 merged pull requests. AI-agent changes were about twice as likely as human changes to introduce a known-vulnerable dependency (odds ratio 2.06, 95% CI 1.76–2.41).
-- **[Cross-Project Vulnerability Detection](https://github.com/ahmadmustafa02/cross-project-vulnerability-detection)**: classical ML models and CodeBERT, evaluated across nine open-source projects, measuring how well predictions and explanations hold up when the model moves to a new project.
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/ahmadmustafa02/ai-agent-dependency-vulns">Dependency Vulnerabilities in AI-Agent Pull Requests</a></b><br><br>
+      <sub>An empirical study of <b>17,727</b> merged pull requests. AI-agent changes were about twice as likely as human changes to introduce a known-vulnerable dependency (<b>odds ratio 2.06</b>, 95% CI 1.76–2.41).</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/ahmadmustafa02/cross-project-vulnerability-detection">Cross-Project Vulnerability Detection</a></b><br><br>
+      <sub>Classical ML models and CodeBERT, evaluated across <b>nine</b> open-source projects, measuring how well predictions and explanations hold up when the model moves to a new project.</sub>
+    </td>
+  </tr>
+</table>
 
 <br>
 
 ## Tech Stack
 
-<table>
+<table width="100%">
   <tr>
-    <td><b>Languages</b></td>
+    <td width="160"><b>Languages</b></td>
     <td><img src="https://skillicons.dev/icons?i=ts,js,py,dart,cpp" height="40" alt="TypeScript, JavaScript, Python, Dart, C++"></td>
   </tr>
   <tr>
@@ -126,7 +164,17 @@ A production-style GitHub App that reviews pull requests through an event-driven
 
 ## Education
 
-**BS Computer Science**, COMSATS University Islamabad · 2023 – 2027
-
-**Certifications:** Machine Learning Specialization (DeepLearning.AI) · Introduction to Model Context Protocol (Anthropic) · Google UX Design Professional Certificate<br>
-**Awards:** Silver Tier, Google Antigravity AI Seekho 2026
+<table width="100%">
+  <tr>
+    <td>
+      <b>BS Computer Science</b><br>
+      <sub>COMSATS University Islamabad</sub>
+    </td>
+    <td align="right"><sub>2023 – 2027</sub></td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <sub><b>Certifications:</b> Machine Learning Specialization (DeepLearning.AI) · Introduction to Model Context Protocol (Anthropic) · Google UX Design Professional Certificate</sub>
+    </td>
+  </tr>
+</table>
