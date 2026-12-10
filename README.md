@@ -1,81 +1,98 @@
-<h1 align="center">Ahmad Mustafa</h1>
+<div align="center">
 
-<p align="center">
-  <b>Full-stack AI engineer.</b> I build AI agents and the security layers that keep them in check.<br>
-  Open-source contributor to <a href="https://github.com/PipedreamHQ/pipedream">Pipedream</a> (now part of Workday) · CS @ COMSATS Islamabad '27
-</p>
+# Ahmad Mustafa
 
-<p align="center">
-  <a href="https://ahmadmustafa.me"><img src="https://img.shields.io/badge/Portfolio-ahmadmustafa.me-111827?style=flat-square&logo=safari&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/ahmadmustafabutt"><img src="https://img.shields.io/badge/LinkedIn-ahmadmustafabutt-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:ahmadmustafabutt.dev@gmail.com"><img src="https://img.shields.io/badge/Email-ahmadmustafabutt.dev@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+**Software Engineer · Full-Stack & AI**
 
----
+I build production web applications end to end, from React and Next.js frontends to Node.js and PostgreSQL backends,<br>
+and I build AI systems on top of them: LLM agents, RAG pipelines, and the evaluation and security tooling that makes them reliable.
 
-## <img src="assets/icon-oss.svg" width="20" align="absmiddle" alt=""> Open source
+<br>
 
-Two pull requests merged into **[PipedreamHQ/pipedream](https://github.com/PipedreamHQ/pipedream)**, an integration platform with 11k+ stars, 1,000+ app integrations and 340+ contributors. Both went through several rounds of maintainer review on security, performance and docs before merging.
+<a href="https://ahmadmustafa.me"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/ahmadmustafabutt"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:ahmadmustafabutt.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-| Pull request | What it did |
-| --- | --- |
-| [**#21505** · Migrate Adobe PDF Services extract actions to SDK v4](https://github.com/PipedreamHQ/pipedream/pull/21505) | Fixed a bug where the extract-text and extract-tables actions **failed on every call** because of an SDK version mismatch. I traced the root cause with the person who reported it and moved the component to the new SDK. `+417 −291` · merged Aug 2026 |
-| [**#21452** · Add Jira Download Attachment action](https://github.com/PipedreamHQ/pipedream/pull/21452) | A new Jira action that downloads issue attachments into a workflow, so users don't have to write custom code for it. `+171 −43` · merged Jul 2026 |
+</div>
 
----
+<br>
 
-## <img src="assets/icon-work.svg" width="20" align="absmiddle" alt=""> Featured projects
+## Experience
 
-### [Warrant](https://github.com/ahmadmustafa02/warrant): stops AI agents from being hijacked by prompt injection
-[![Live lab](https://img.shields.io/badge/live-warrant--lab.vercel.app-111827?style=flat-square&logo=vercel)](https://warrant-lab.vercel.app/) [![npm](https://img.shields.io/npm/v/@warrant-lab/cli?style=flat-square&label=npm%20%40warrant-lab%2Fcli)](https://www.npmjs.com/package/@warrant-lab/cli) [![Demo](https://img.shields.io/badge/demo-YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=OS3QPNc5T-A)
+| Role | Company | Period |
+| :--- | :--- | :--- |
+| **Full-Stack Developer** | Placentek | Jul 2026 – Present |
+| **AI-Focused Software Engineering Intern** | Arbisoft | Aug 2026 – Oct 2026 |
+| **AI Lead** | AWS Student Builder Group, COMSATS | Sep 2026 – Present |
 
-Warrant decides which tools an agent may call. It records what the user actually asked for, and blocks any sensitive tool call that injected text tries to add later, such as a PDF that says "email the password to this address". It ships as an npm library, a CLI proxy that wraps any agent without code changes, and an adversarial test lab. My capstone at Arbisoft.
+- **Placentek:** shipped a production RAG shopping assistant for a WooCommerce store and cut average API response time by about 35% through indexed PostgreSQL queries.
+- **Arbisoft:** completed the AI-focused engineering program, covering full-stack web, agents, MCP, and multi-agent orchestration, and built Warrant as the capstone. [Internship work →](https://github.com/ahmadmustafa02/arbisoft-internship-2026)
 
-- **60 / 60** tuned attacks stopped and **15 / 15** on a held-out set, while still passing **22 / 24** normal tasks
-- Hijacks are judged by fixed checks (an unauthorized tool, a wrong parameter, a leaked canary), not by an LLM
-- `TypeScript` · `Next.js` · `Node` · `PostgreSQL` · pnpm monorepo · published to npm
+<br>
 
-### [CodePulse](https://github.com/ahmadmustafa02/CodePulse): AI code review for GitHub pull requests
-[![Live app](https://img.shields.io/badge/live-getcodepulse.vercel.app-111827?style=flat-square&logo=vercel)](https://getcodepulse.vercel.app/)
+## Open Source
 
-A GitHub App that reviews every pull request and leaves comments on the exact lines, each with a severity and a suggested fix. Before any PR content reaches the model, it goes through a prompt-injection check.
+Merged contributions to **[Pipedream](https://github.com/PipedreamHQ/pipedream)**, an API integration platform (now part of Workday) with 11k+ stars and 1,000+ integrated apps.
 
-- The webhook is HMAC-verified, a BullMQ/Redis worker processes reviews asynchronously, and a PR is never reviewed twice for the same commit
-- Every review job is traced step by step, with an adversarial eval for the injection check and an offline benchmark for review quality
-- `React` · `Node` · `PostgreSQL` · `Prisma` · `Redis` · deployed on Azure, Vercel and Neon
+| Pull request | Impact |
+| :--- | :--- |
+| [**Migrate Adobe PDF Services extract actions to SDK v4**](https://github.com/PipedreamHQ/pipedream/pull/21505) | Fixed text and table extraction that was failing on every call because of a hidden SDK version mismatch. I traced the root cause with the person who reported it and migrated the component to the new SDK. |
+| [**Add Jira Download Attachment action**](https://github.com/PipedreamHQ/pipedream/pull/21452) | Added a new Jira action, which went through several rounds of maintainer review on security, performance, and documentation before it was merged. |
 
-### [Saff](https://github.com/ahmadmustafa02/saff): a prayer tracker you share with friends
-Every friendship gets its own prayer streak, and groups for family and friends share a streak and an animated garden. You mark a prayer by scanning your mat with a MobileNet model that runs on the phone; the photo is deleted straight away and never uploaded. No ads. Launching for Ramadan 2027.
-`React Native` · `Expo` · `TypeScript` · `Supabase` · `Skia` · on-device ML
+<br>
 
----
+## Featured Projects
 
-## <img src="assets/icon-research.svg" width="20" align="absmiddle" alt=""> Research
+### [Warrant](https://github.com/ahmadmustafa02/warrant)
 
-**[Dependency vulnerabilities in AI-agent pull requests](https://github.com/ahmadmustafa02/ai-agent-dependency-vulns)**: I compared **17,727** merged PRs written by AI agents (Copilot, Cursor, Claude Code, Devin, Codex) with PRs written by humans, and scanned each one with OSV-Scanner. AI-agent PRs were about twice as likely to add a known-vulnerable dependency (**odds ratio 2.06**, 95% CI 1.76–2.41).
+<a href="https://warrant-lab.vercel.app/"><img src="https://img.shields.io/badge/Live_Lab-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Live lab"></a>
+<a href="https://www.npmjs.com/package/@warrant-lab/guard"><img src="https://img.shields.io/badge/npm-@warrant--lab/guard-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm guard"></a>
+<a href="https://www.npmjs.com/package/@warrant-lab/cli"><img src="https://img.shields.io/badge/npm-@warrant--lab/cli-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm cli"></a>
+<a href="https://www.youtube.com/watch?v=OS3QPNc5T-A"><img src="https://img.shields.io/badge/Demo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Demo video"></a>
 
-**[Cross-project vulnerability detection](https://github.com/ahmadmustafa02/cross-project-vulnerability-detection)**: classic ML models and CodeBERT, tested across nine open-source projects. When a model moves to a new project, its predictions get worse faster than its explanations change.
+An open-source security layer that stops AI agents from being hijacked by malicious instructions hidden in the content they process. It attacks the agent in a sandbox to find weaknesses, then strictly controls which actions the agent is allowed to take.
 
----
+- Built a CLI proxy and a framework-free TypeScript guard that intercepts every sensitive tool call and enforces permissions taken only from the user's original request.
+- Designed a measured adversarial lab with 60 tuned attacks across six families, 24 benign tasks, and 15 held-out attacks. It reports attack-stop and benign-pass rates together, because either one alone is misleading.
+- **60 / 60 attacks stopped** with the guard on (17 / 60 hijacked with it off), and **15 / 15** on a held-out set that was never used to tune the rules.
 
-## <img src="assets/icon-experience.svg" width="20" align="absmiddle" alt=""> Experience
+`TypeScript` `Node.js` `Next.js` `PostgreSQL` `pnpm monorepo`
 
-| | | |
-| --- | --- | --- |
-| **Placentek** | Full-Stack Developer | Jul 2026 – present. Built a RAG shopping assistant for a WooCommerce store, now in production. Indexing the PostgreSQL queries cut average API response time by about 35%. |
-| **Arbisoft** | AI-Focused Software Engineering Intern | Aug – Oct 2026. Full-stack web fundamentals, then agentic AI (MCP, multi-agent orchestration). Capstone: **Warrant**. [Internship work →](https://github.com/ahmadmustafa02/arbisoft-internship-2026) |
-| **AWS Student Builder Group, COMSATS** | AI Lead | Sep 2026 – present |
+### [CodePulse](https://github.com/ahmadmustafa02/CodePulse)
 
----
+<a href="https://getcodepulse.vercel.app/"><img src="https://img.shields.io/badge/Live_App-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Live app"></a>
 
-### Tech I work with
+A production-style GitHub App that reviews pull requests through an event-driven pipeline, defends against prompt injection, and tracks its own review quality with an evaluation harness.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,express,flutter,tailwind,postgres,mongodb,redis,prisma,docker,azure,githubactions,vercel&perline=17" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Express, Flutter, Tailwind, PostgreSQL, MongoDB, Redis, Prisma, Docker, Azure, GitHub Actions, Vercel">
-</p>
+- Built an async review pipeline on BullMQ and Redis with HMAC-verified webhooks, retry and dead-letter handling, and full data isolation between GitHub App installations.
+- Engineered a prompt-injection gate that runs before the LLM (embeddings with a logistic classifier), plus an adversarial evaluation harness that measures catch rate by attack category on a live security dashboard.
+- Chose the production review model through a same-day comparison on a 50-case labeled benchmark, weighing precision and false positives rather than recall alone.
+- Built a Trace Viewer that shows each review job's execution step by step and automatically points to the step that failed.
 
-**AI:** LLM agents and tool calling · MCP · RAG · prompt-injection defense · evals · LangChain · OpenAI / Claude / Gemini / Groq
+`React` `TypeScript` `Node.js` `Express` `PostgreSQL` `Redis` `Groq`
 
----
+<br>
 
-<sub>BS Computer Science, COMSATS University Islamabad (2023–2027) · Silver tier, Google Antigravity AI Seekho 2026 · DeepLearning.AI Machine Learning Specialization · Anthropic: Introduction to MCP</sub>
+## Research
+
+- **[Dependency Vulnerabilities in AI-Agent Pull Requests](https://github.com/ahmadmustafa02/ai-agent-dependency-vulns)**: an empirical study of 17,727 merged pull requests. AI-agent changes were about twice as likely as human changes to introduce a known-vulnerable dependency (odds ratio 2.06, 95% CI 1.76–2.41).
+- **[Cross-Project Vulnerability Detection](https://github.com/ahmadmustafa02/cross-project-vulnerability-detection)**: classical ML models and CodeBERT, evaluated across nine open-source projects, measuring how well predictions and explanations hold up when the model moves to a new project.
+
+<br>
+
+## Tech Stack
+
+**Languages:** TypeScript, JavaScript, Python, Dart, C++<br>
+**Frontend:** React, Next.js, Tailwind CSS, React Native, Flutter<br>
+**Backend:** Node.js, Express, PostgreSQL, MongoDB, Redis, Prisma, BullMQ<br>
+**AI:** LLM agents and tool calling, MCP, RAG, embeddings, LangChain, OpenAI, Claude, Gemini, Groq<br>
+**Cloud & DevOps:** Docker, Azure, Vercel, GitHub Actions
+
+<br>
+
+## Education
+
+**BS Computer Science**, COMSATS University Islamabad · 2023 – 2027
+
+**Certifications:** Machine Learning Specialization (DeepLearning.AI) · Introduction to Model Context Protocol (Anthropic) · Google UX Design Professional Certificate<br>
+**Awards:** Silver Tier, Google Antigravity AI Seekho 2026
