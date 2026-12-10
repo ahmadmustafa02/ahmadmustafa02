@@ -20,18 +20,18 @@
 <table width="100%">
   <tr>
     <td align="center" width="80"><img src="assets/placentek.png" width="44" alt="Placentek"></td>
-    <td><b>Full-Stack Developer</b><br><sub>Placentek</sub></td>
-    <td align="right"><sub>Jul 2026 – Present</sub></td>
+    <td width="1000"><b>Full-Stack Developer</b><br><sub>Placentek</sub></td>
+    <td align="right" width="170"><sub>Jul 2026 – Present</sub></td>
   </tr>
   <tr>
     <td align="center" width="80"><img src="assets/arbisoft.png" width="44" alt="Arbisoft"></td>
-    <td><b>AI-Focused Software Engineering Intern</b><br><sub>Arbisoft</sub></td>
-    <td align="right"><sub>Aug 2026 – Oct 2026</sub></td>
+    <td width="1000"><b>AI-Focused Software Engineering Intern</b><br><sub>Arbisoft</sub></td>
+    <td align="right" width="170"><sub>Aug 2026 – Oct 2026</sub></td>
   </tr>
   <tr>
     <td align="center" width="80"><img src="https://skillicons.dev/icons?i=aws" width="44" alt="AWS"></td>
-    <td><b>AI Lead</b><br><sub>AWS Student Builder Group, COMSATS</sub></td>
-    <td align="right"><sub>Sep 2026 – Present</sub></td>
+    <td width="1000"><b>AI Lead</b><br><sub>AWS Student Builder Group, COMSATS</sub></td>
+    <td align="right" width="170"><sub>Sep 2026 – Present</sub></td>
   </tr>
 </table>
 
@@ -170,7 +170,7 @@
       <b>BS Computer Science</b><br>
       <sub>COMSATS University Islamabad</sub>
     </td>
-    <td align="right"><sub>2023 – 2027</sub></td>
+    <td align="right" width="170"><sub>2023 – 2027</sub></td>
   </tr>
   <tr>
     <td colspan="2">
