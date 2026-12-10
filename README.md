@@ -19,14 +19,23 @@ and I build AI systems on top of them: LLM agents, RAG pipelines, and the evalua
 
 ## Experience
 
-| Role | Company | Period |
-| :--- | :--- | :--- |
-| **Full-Stack Developer** | Placentek | Jul 2026 – Present |
-| **AI-Focused Software Engineering Intern** | Arbisoft | Aug 2026 – Oct 2026 |
-| **AI Lead** | AWS Student Builder Group, COMSATS | Sep 2026 – Present |
-
-- **Placentek:** shipped a production RAG shopping assistant for a WooCommerce store and cut average API response time by about 35% through indexed PostgreSQL queries.
-- **Arbisoft:** completed the AI-focused engineering program, covering full-stack web, agents, MCP, and multi-agent orchestration, and built Warrant as the capstone. [Internship work →](https://github.com/ahmadmustafa02/arbisoft-internship-2026)
+<table>
+  <tr>
+    <td align="center" width="64"><img src="assets/placentek.png" width="40" alt="Placentek"></td>
+    <td><b>Full-Stack Developer</b><br>Placentek</td>
+    <td>Jul 2026 – Present</td>
+  </tr>
+  <tr>
+    <td align="center" width="64"><img src="assets/arbisoft.png" width="40" alt="Arbisoft"></td>
+    <td><b>AI-Focused Software Engineering Intern</b><br>Arbisoft</td>
+    <td>Aug 2026 – Oct 2026</td>
+  </tr>
+  <tr>
+    <td align="center" width="64"><img src="https://skillicons.dev/icons?i=aws" width="40" alt="AWS"></td>
+    <td><b>AI Lead</b><br>AWS Student Builder Group, COMSATS</td>
+    <td>Sep 2026 – Present</td>
+  </tr>
+</table>
 
 <br>
 
@@ -82,11 +91,36 @@ A production-style GitHub App that reviews pull requests through an event-driven
 
 ## Tech Stack
 
-**Languages:** TypeScript, JavaScript, Python, Dart, C++<br>
-**Frontend:** React, Next.js, Tailwind CSS, React Native, Flutter<br>
-**Backend:** Node.js, Express, PostgreSQL, MongoDB, Redis, Prisma, BullMQ<br>
-**AI:** LLM agents and tool calling, MCP, RAG, embeddings, LangChain, OpenAI, Claude, Gemini, Groq<br>
-**Cloud & DevOps:** Docker, Azure, Vercel, GitHub Actions
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,py,dart,cpp" height="40" alt="TypeScript, JavaScript, Python, Dart, C++"></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter" height="40" alt="React, Next.js, Tailwind CSS, Flutter"></td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,redis,prisma" height="40" alt="Node.js, Express, PostgreSQL, MongoDB, Redis, Prisma"></td>
+  </tr>
+  <tr>
+    <td><b>Cloud &amp; DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,azure,aws,vercel,githubactions" height="40" alt="Docker, Azure, AWS, Vercel, GitHub Actions"></td>
+  </tr>
+  <tr>
+    <td><b>AI</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI">
+      <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude">
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
+      <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq">
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
+      <img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP">
+      <img src="https://img.shields.io/badge/RAG-0F766E?style=for-the-badge" alt="RAG">
+    </td>
+  </tr>
+</table>
 
 <br>
 
