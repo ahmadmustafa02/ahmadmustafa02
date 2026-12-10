@@ -66,7 +66,8 @@
 <table width="100%">
   <tr>
     <td width="42%" valign="top">
-      <a href="https://www.youtube.com/watch?v=OS3QPNc5T-A"><img src="https://img.youtube.com/vi/OS3QPNc5T-A/maxresdefault.jpg" width="100%" alt="Warrant demo video"></a>
+      <a href="https://www.youtube.com/watch?v=OS3QPNc5T-A"><img width="1856" height="915" alt="image" src="https://github.com/user-attachments/assets/76446091-d047-4bbb-87d7-226cbf8fe083" />
+</a>
     </td>
     <td valign="top">
       <h3><a href="https://github.com/ahmadmustafa02/warrant">Warrant</a></h3>
