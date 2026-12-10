@@ -3,7 +3,7 @@
 <p align="center"><b>Software Engineer · Full-Stack &amp; AI</b></p>
 
 <p align="center">
-  I build production web applications end to end, from React and Next.js frontends to Node.js and PostgreSQL backends,<br>
+  I build production web and mobile applications end to end, from React and Next.js frontends to Node.js and PostgreSQL backends,<br>
   and I build AI systems on top of them: LLM agents, RAG pipelines, and the evaluation and security tooling that makes them reliable.
 </p>
 
