@@ -66,16 +66,14 @@
 <table width="100%">
   <tr>
     <td width="42%" valign="top">
-      <a href="https://www.youtube.com/watch?v=OS3QPNc5T-A"><img width="1856" height="915" alt="image" src="https://github.com/user-attachments/assets/76446091-d047-4bbb-87d7-226cbf8fe083" />
-</a>
+      <a href="https://www.youtube.com/watch?v=OS3QPNc5T-A"><img src="https://img.youtube.com/vi/OS3QPNc5T-A/maxresdefault.jpg" width="100%" alt="Warrant demo video"></a>
     </td>
     <td valign="top">
       <h3><a href="https://github.com/ahmadmustafa02/warrant">Warrant</a></h3>
       <a href="https://warrant-lab.vercel.app/"><img src="https://img.shields.io/badge/Live_Lab-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Live lab"></a>
       <a href="https://www.npmjs.com/package/@warrant-lab/guard"><img src="https://img.shields.io/badge/npm-guard-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm guard"></a>
       <a href="https://www.npmjs.com/package/@warrant-lab/cli"><img src="https://img.shields.io/badge/npm-cli-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm cli"></a>
-      <a href="https://www.youtube.com/watch?v=OS3QPNc5T-A"><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e84fcd87-0d18-46e7-86e0-9c1383a47fe8" />
-</a>
+      <a href="https://www.youtube.com/watch?v=OS3QPNc5T-A"><img src="https://img.shields.io/badge/Demo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Demo video"></a>
       <p>An open-source security layer that stops AI agents from being hijacked by malicious instructions hidden in the content they process. It attacks the agent in a sandbox to find weaknesses, then strictly controls which actions the agent is allowed to take.</p>
       <p><b>60 / 60</b> attacks stopped &nbsp;·&nbsp; <b>15 / 15</b> on a held-out set</p>
     </td>
