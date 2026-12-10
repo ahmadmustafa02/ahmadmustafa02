@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="assets/header.svg" width="100%" alt="Ahmad Mustafa · Software Engineer · Full-Stack & AI">
-</p>
+<h1 align="center">Ahmad Mustafa</h1>
+
+<p align="center"><b>Software Engineer · Full-Stack &amp; AI</b></p>
 
 <p align="center">
   I build production web applications end to end, from React and Next.js frontends to Node.js and PostgreSQL backends,<br>
