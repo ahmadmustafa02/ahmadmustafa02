@@ -92,7 +92,8 @@
 <table width="100%">
   <tr>
     <td width="42%" valign="top">
-      <a href="https://getcodepulse.vercel.app/"><img src="https://github.com/user-attachments/assets/15b137d5-b2fe-43bb-80ae-049112fd7492" width="100%" alt="CodePulse dashboard"></a>
+      <a href="https://getcodepulse.vercel.app/"><img width="1902" height="919" alt="image" src="https://github.com/user-attachments/assets/a054f590-f806-441a-952f-af23d7afcbd9" />
+</a>
     </td>
     <td valign="top">
       <h3><a href="https://github.com/ahmadmustafa02/CodePulse">CodePulse</a></h3>
