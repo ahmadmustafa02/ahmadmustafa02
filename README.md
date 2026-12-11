@@ -16,14 +16,15 @@
 </p>
 
 <p align="center">
-  <a href="https://ahmadmustafa.me"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/ahmadmustafabutt"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:ahmadmustafabutt.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://ahmadmustafa.me"><img src="https://img.shields.io/badge/Portfolio-2a1a63?style=for-the-badge&labelColor=1d1240&logo=googlechrome&logoColor=ffd1f0" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/ahmadmustafabutt"><img src="https://img.shields.io/badge/LinkedIn-7c5cff?style=for-the-badge&labelColor=1d1240&logo=linkedin&logoColor=ffd1f0" alt="LinkedIn"></a>
+  <a href="mailto:ahmadmustafabutt.dev@gmail.com"><img src="https://img.shields.io/badge/Email-ff6fb5?style=for-the-badge&labelColor=1d1240&logo=gmail&logoColor=ffd1f0" alt="Email"></a>
 </p>
 
 <br>
 
-## 💼 Experience
+<img src="assets/h-experience.svg" width="100%" alt="Experience">
+<br>
 
 <table width="100%">
   <tr>
@@ -45,21 +46,22 @@
 
 <br>
 
-## 💜 Open Source
+<img src="assets/h-opensource.svg" width="100%" alt="Open Source">
+<br>
 
 <table width="100%">
   <tr>
     <td align="center" width="80" rowspan="2"><a href="https://github.com/PipedreamHQ/pipedream"><img src="https://github.com/PipedreamHQ.png" width="48" alt="Pipedream"></a></td>
     <td>
       <b><a href="https://github.com/PipedreamHQ/pipedream/pull/21505">Migrate Adobe PDF Services extract actions to SDK v4</a></b>&nbsp;
-      <img src="https://img.shields.io/badge/merged-8957E5?style=flat-square&logo=github&logoColor=white" alt="merged"><br>
+      <img src="https://img.shields.io/badge/merged-5b3fa8?style=for-the-badge&labelColor=1d1240&logo=github&logoColor=ffd1f0" alt="merged"><br>
       <sub>Fixed text and table extraction that was failing on every call because of a hidden SDK version mismatch. I traced the root cause with the person who reported it and migrated the component to the new SDK.</sub>
     </td>
   </tr>
   <tr>
     <td>
       <b><a href="https://github.com/PipedreamHQ/pipedream/pull/21452">Add Jira Download Attachment action</a></b>&nbsp;
-      <img src="https://img.shields.io/badge/merged-8957E5?style=flat-square&logo=github&logoColor=white" alt="merged"><br>
+      <img src="https://img.shields.io/badge/merged-2a1a63?style=for-the-badge&labelColor=1d1240&logo=github&logoColor=ffd1f0" alt="merged"><br>
       <sub>Added a new Jira action, which went through several rounds of maintainer review on security, performance, and documentation before it was merged.</sub>
     </td>
   </tr>
@@ -69,7 +71,8 @@
 
 <br><br>
 
-## 🚀 Featured Projects
+<img src="assets/h-projects.svg" width="100%" alt="Featured Projects">
+<br>
 
 <table width="100%">
   <tr>
@@ -79,10 +82,10 @@
     </td>
     <td valign="top">
       <h3><a href="https://github.com/ahmadmustafa02/warrant">Warrant</a></h3>
-      <a href="https://warrant-lab.vercel.app/"><img src="https://img.shields.io/badge/Live_Lab-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Live lab"></a>
-      <a href="https://www.npmjs.com/package/@warrant-lab/guard"><img src="https://img.shields.io/badge/npm-guard-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm guard"></a>
-      <a href="https://www.npmjs.com/package/@warrant-lab/cli"><img src="https://img.shields.io/badge/npm-cli-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm cli"></a>
-      <a href="https://www.youtube.com/watch?v=OS3QPNc5T-A"><img src="https://img.shields.io/badge/Demo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Demo video"></a>
+      <a href="https://warrant-lab.vercel.app/"><img src="https://img.shields.io/badge/Live_Lab-7c5cff?style=for-the-badge&labelColor=1d1240&logo=vercel&logoColor=ffd1f0" alt="Live lab"></a>
+      <a href="https://www.npmjs.com/package/@warrant-lab/guard"><img src="https://img.shields.io/badge/npm-guard-ff6fb5?style=for-the-badge&labelColor=1d1240&logo=npm&logoColor=ffd1f0" alt="npm guard"></a>
+      <a href="https://www.npmjs.com/package/@warrant-lab/cli"><img src="https://img.shields.io/badge/npm-cli-5b3fa8?style=for-the-badge&labelColor=1d1240&logo=npm&logoColor=ffd1f0" alt="npm cli"></a>
+      <a href="https://www.youtube.com/watch?v=OS3QPNc5T-A"><img src="https://img.shields.io/badge/Demo-2a1a63?style=for-the-badge&labelColor=1d1240&logo=youtube&logoColor=ffd1f0" alt="Demo video"></a>
       <p>An open-source security layer that stops AI agents from being hijacked by malicious instructions hidden in the content they process. It attacks the agent in a sandbox to find weaknesses, then strictly controls which actions the agent is allowed to take.</p>
       <p><b>60 / 60</b> attacks stopped &nbsp;·&nbsp; <b>15 / 15</b> on a held-out set</p>
     </td>
@@ -105,7 +108,7 @@
     </td>
     <td valign="top">
       <h3><a href="https://github.com/ahmadmustafa02/CodePulse">CodePulse</a></h3>
-      <a href="https://getcodepulse.vercel.app/"><img src="https://img.shields.io/badge/Live_App-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Live app"></a>
+      <a href="https://getcodepulse.vercel.app/"><img src="https://img.shields.io/badge/Live_App-7c5cff?style=for-the-badge&labelColor=1d1240&logo=vercel&logoColor=ffd1f0" alt="Live app"></a>
       <p>A production-style GitHub App that reviews pull requests through an event-driven pipeline, defends against prompt injection, and tracks its own review quality with an evaluation harness.</p>
     </td>
   </tr>
@@ -120,7 +123,8 @@
 
 <br>
 
-## 🔬 Research
+<img src="assets/h-research.svg" width="100%" alt="Research">
+<br>
 
 <table width="100%">
   <tr>
@@ -137,7 +141,8 @@
 
 <br>
 
-## 🛠️ Tech Stack
+<img src="assets/h-stack.svg" width="100%" alt="Tech Stack">
+<br>
 
 <table width="100%">
   <tr>
@@ -159,20 +164,21 @@
   <tr>
     <td><b>AI</b></td>
     <td>
-      <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI">
-      <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude">
-      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
-      <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq">
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
-      <img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP">
-      <img src="https://img.shields.io/badge/RAG-0F766E?style=for-the-badge" alt="RAG">
+      <img src="https://img.shields.io/badge/OpenAI-ff6fb5?style=for-the-badge&labelColor=1d1240&logo=openai&logoColor=ffd1f0" alt="OpenAI">
+      <img src="https://img.shields.io/badge/Claude-5b3fa8?style=for-the-badge&labelColor=1d1240&logo=anthropic&logoColor=ffd1f0" alt="Claude">
+      <img src="https://img.shields.io/badge/Gemini-2a1a63?style=for-the-badge&labelColor=1d1240&logo=googlegemini&logoColor=ffd1f0" alt="Gemini">
+      <img src="https://img.shields.io/badge/Groq-7c5cff?style=for-the-badge&labelColor=1d1240" alt="Groq">
+      <img src="https://img.shields.io/badge/LangChain-ff6fb5?style=for-the-badge&labelColor=1d1240&logo=langchain&logoColor=ffd1f0" alt="LangChain">
+      <img src="https://img.shields.io/badge/MCP-5b3fa8?style=for-the-badge&labelColor=1d1240&logo=anthropic&logoColor=ffd1f0" alt="MCP">
+      <img src="https://img.shields.io/badge/RAG-2a1a63?style=for-the-badge&labelColor=1d1240" alt="RAG">
     </td>
   </tr>
 </table>
 
 <br>
 
-## 🎓 Education
+<img src="assets/h-education.svg" width="100%" alt="Education">
+<br>
 
 <table width="100%">
   <tr>
@@ -192,7 +198,8 @@
 <br>
 
 <!-- ================= CONTRIBUTION SNAKE (needs the snake.yml workflow) ================= -->
-## 🐍 My Contribution Snake
+<img src="assets/h-snake.svg" width="100%" alt="My Contribution Snake">
+<br>
 
 <p align="center">
   <picture>
