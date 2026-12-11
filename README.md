@@ -1,8 +1,3 @@
-<!-- ================= HEADER BANNER (animated, twinkling stars) ================= -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:ff9a9e,50:a18cd1,100:7ee8fa&text=Ahmad%20Mustafa&fontColor=ffffff&fontSize=54&fontAlignY=38&animation=twinkling&desc=Software%20Engineer%20%C2%B7%20Full-Stack%20%26%20AI&descSize=20&descAlignY=60" alt="Ahmad Mustafa banner">
-</p>
-
 <!-- ================= TYPING ANIMATION ================= -->
 <p align="center">
   <a href="https://github.com/ahmadmustafa02">
@@ -202,7 +197,4 @@
   </picture>
 </p>
 
-<!-- ================= FOOTER WAVE ================= -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:ff9a9e,50:a18cd1,100:7ee8fa&text=Thanks%20for%20stopping%20by%20%F0%9F%92%9C&fontColor=ffffff&fontSize=22&fontAlignY=70&animation=fadeIn" alt="Footer">
 </p>
