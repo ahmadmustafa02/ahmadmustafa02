@@ -1,7 +1,12 @@
+<!-- ================= HEADER BANNER (animated, twinkling stars) ================= -->
+<p align="center">
+  <img width="100%" src="assets/banner.svg" alt="Ahmad Mustafa banner">
+</p>
+
 <!-- ================= TYPING ANIMATION ================= -->
 <p align="center">
   <a href="https://github.com/ahmadmustafa02">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=A18CD1&center=true&vCenter=true&width=720&height=50&lines=Full-Stack+Engineer+%E2%9C%A8;Building+AI+agents+that+are+safe+to+trust+%F0%9F%9B%A1%EF%B8%8F;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL;Open+source+contributor+%40+Pipedream+%F0%9F%92%9C" alt="Typing animation">
+    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=3000&pause=1000&color=A5F3FC&center=true&vCenter=true&width=820&height=50&lines=Full-Stack+Engineer;Building+AI+agents+you+can+trust;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL;Open+source+contributor+%40+Pipedream" alt="Typing animation">
   </a>
 </p>
 
@@ -186,4 +191,18 @@
 
 <br>
 
+<!-- ================= CONTRIBUTION SNAKE (needs the snake.yml workflow) ================= -->
+## 🐍 My Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmadmustafa02/ahmadmustafa02/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmadmustafa02/ahmadmustafa02/output/github-snake.svg">
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/ahmadmustafa02/ahmadmustafa02/output/github-snake.svg">
+  </picture>
+</p>
+
+<!-- ================= FOOTER WAVE ================= -->
+<p align="center">
+  <img width="100%" src="assets/footer.svg" alt="Footer">
 </p>
