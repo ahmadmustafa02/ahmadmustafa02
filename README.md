@@ -6,7 +6,7 @@
 <!-- ================= TYPING ANIMATION ================= -->
 <p align="center">
   <a href="https://github.com/ahmadmustafa02">
-    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=3000&pause=1000&color=A5F3FC&center=true&vCenter=true&width=820&height=50&lines=Full-Stack+Engineer;Building+AI+agents+you+can+trust;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL;Open+source+contributor+%40+Pipedream" alt="Typing animation">
+    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=3000&pause=1000&color=A5F3FC&center=true&vCenter=true&width=820&height=50&lines=Turning+ideas+into+production-ready+products;Building+SaaS+products+end+to+end;Web+and+mobile+app+development;Building+fast%2C+shipping+faster;Open+source+contributor" alt="Typing animation">
   </a>
 </p>
 
