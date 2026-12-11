@@ -1,6 +1,14 @@
-<h1 align="center">Ahmad Mustafa</h1>
+<!-- ================= HEADER BANNER (animated, twinkling stars) ================= -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:ff9a9e,50:a18cd1,100:7ee8fa&text=Ahmad%20Mustafa&fontColor=ffffff&fontSize=54&fontAlignY=38&animation=twinkling&desc=Software%20Engineer%20%C2%B7%20Full-Stack%20%26%20AI&descSize=20&descAlignY=60" alt="Ahmad Mustafa banner">
+</p>
 
-<p align="center"><b>Software Engineer · Full-Stack &amp; AI</b></p>
+<!-- ================= TYPING ANIMATION ================= -->
+<p align="center">
+  <a href="https://github.com/ahmadmustafa02">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=A18CD1&center=true&vCenter=true&width=720&height=50&lines=Full-Stack+Engineer+%E2%9C%A8;Building+AI+agents+that+are+safe+to+trust+%F0%9F%9B%A1%EF%B8%8F;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL;Open+source+contributor+%40+Pipedream+%F0%9F%92%9C" alt="Typing animation">
+  </a>
+</p>
 
 <p align="center">
   I build production web and mobile applications end to end, from React and Next.js frontends to Node.js and PostgreSQL backends,<br>
@@ -15,7 +23,7 @@
 
 <br>
 
-## Experience
+## 💼 Experience
 
 <table width="100%">
   <tr>
@@ -37,7 +45,7 @@
 
 <br>
 
-## Open Source
+## 💜 Open Source
 
 <table width="100%">
   <tr>
@@ -61,7 +69,7 @@
 
 <br><br>
 
-## Featured Projects
+## 🚀 Featured Projects
 
 <table width="100%">
   <tr>
@@ -112,7 +120,7 @@
 
 <br>
 
-## Research
+## 🔬 Research
 
 <table width="100%">
   <tr>
@@ -129,7 +137,7 @@
 
 <br>
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 <table width="100%">
   <tr>
@@ -164,7 +172,7 @@
 
 <br>
 
-## Education
+## 🎓 Education
 
 <table width="100%">
   <tr>
@@ -180,3 +188,21 @@
     </td>
   </tr>
 </table>
+
+<br>
+
+<!-- ================= CONTRIBUTION SNAKE (needs the snake.yml workflow) ================= -->
+## 🐍 My Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmadmustafa02/ahmadmustafa02/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmadmustafa02/ahmadmustafa02/output/github-snake.svg">
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/ahmadmustafa02/ahmadmustafa02/output/github-snake.svg">
+  </picture>
+</p>
+
+<!-- ================= FOOTER WAVE ================= -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:ff9a9e,50:a18cd1,100:7ee8fa&text=Thanks%20for%20stopping%20by%20%F0%9F%92%9C&fontColor=ffffff&fontSize=22&fontAlignY=70&animation=fadeIn" alt="Footer">
+</p>
