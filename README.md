@@ -39,7 +39,7 @@
   </tr>
   <tr>
     <td align="center" width="80"><img src="assets/arbisoft.png" width="44" alt="Arbisoft"></td>
-    <td width="1000"><b>AI-Focused Software Engineering Intern</b><br><sub>Arbisoft</sub></td>
+    <td width="1000"><b>Software Engineer Intern</b><br><sub>Arbisoft</sub></td>
     <td align="right" width="170"><sub>Aug 2026 – Oct 2026</sub></td>
   </tr>
   <tr>
