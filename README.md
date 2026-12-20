@@ -1,6 +1,6 @@
 <!-- ================= HEADER BANNER (animated, twinkling stars) ================= -->
 <p align="center">
-  <img width="100%" src="assets/banner-v2.svg" alt="Ahmad Mustafa banner">
+  <img width="100%" src="assets/banner-v3.svg" alt="Ahmad Mustafa banner">
 </p>
 
 <!-- ================= TYPING ANIMATION ================= -->
@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  I build production web and mobile applications end to end, from React and Next.js frontends to Node.js and PostgreSQL backends,<br>
-  and I build AI systems on top of them: LLM agents, RAG pipelines, and the evaluation and security tooling that makes them reliable.
+  I'm a product engineer who builds AI-powered products end to end, from the first sketch to a reliable production release.<br>
+  I work across the whole stack, from clean, fast interfaces to backends, LLM features and AI agents, and I care most about shipping things people actually use.
 </p>
 
 <p align="center">
@@ -27,6 +27,11 @@
 <br>
 
 <table width="100%">
+  <tr>
+    <td align="center" width="80"><a href="https://vynoralabs.live"><img src="assets/vynora.png" width="44" alt="VYNORA Labs"></a></td>
+    <td width="1000"><b>Founder</b><br><sub><a href="https://vynoralabs.live">VYNORA Labs</a></sub></td>
+    <td align="right" width="170"><sub>Jun 2026 – Present</sub></td>
+  </tr>
   <tr>
     <td align="center" width="80"><img src="assets/placentek.png" width="44" alt="Placentek"></td>
     <td width="1000"><b>Product Engineer</b><br><sub>Placentek</sub></td>
