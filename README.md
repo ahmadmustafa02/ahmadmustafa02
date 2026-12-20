@@ -29,8 +29,8 @@
 <table width="100%">
   <tr>
     <td align="center" width="80"><img src="assets/placentek.png" width="44" alt="Placentek"></td>
-    <td width="1000"><b>Full-Stack Developer</b><br><sub>Placentek</sub></td>
-    <td align="right" width="170"><sub>Jul 2026 – Present</sub></td>
+    <td width="1000"><b>Product Engineer</b><br><sub>Placentek</sub></td>
+    <td align="right" width="170"><sub>Jun 2026 – Present</sub></td>
   </tr>
   <tr>
     <td align="center" width="80"><img src="assets/arbisoft.png" width="44" alt="Arbisoft"></td>
