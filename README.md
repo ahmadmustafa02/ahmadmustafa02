@@ -29,7 +29,7 @@
 <table width="100%">
   <tr>
     <td align="center" width="80"><a href="https://vynoralabs.live"><img src="assets/vynora.png" width="44" alt="Vynora Labs"></a></td>
-    <td width="1000"><b>Founder</b><br><sub><a href="https://vynoralabs.live">VYNORA Labs</a></sub></td>
+    <td width="1000"><b>Founder</b><br><sub><a href="https://vynoralabs.live">Vynora Labs</a></sub></td>
     <td align="right" width="170"><sub>Jun 2026 – Present</sub></td>
   </tr>
   <tr>
