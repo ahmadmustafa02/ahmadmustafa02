@@ -56,6 +56,14 @@
 
 <table width="100%">
   <tr>
+    <td align="center" width="80"><a href="https://github.com/microsoft/apm"><img src="https://github.com/microsoft.png" width="48" alt="Microsoft"></a></td>
+    <td>
+      <b><a href="https://github.com/microsoft/apm/pull/7782">Fix misleading install advice in Microsoft APM</a></b>&nbsp;
+      <img src="https://img.shields.io/badge/merged-5b3fa8?style=for-the-badge&labelColor=1d1240&logo=github&logoColor=ffd1f0" alt="merged"><br>
+      <sub>When a package had changed after it was built, the install command told everyone to rebuild it, which only its author can do. Everyone else is now told how to get a clean copy and install it. Merged with unit and integration tests after several rounds of maintainer review.</sub>
+    </td>
+  </tr>
+  <tr>
     <td align="center" width="80" rowspan="2"><a href="https://github.com/PipedreamHQ/pipedream"><img src="https://github.com/PipedreamHQ.png" width="48" alt="Pipedream"></a></td>
     <td>
       <b><a href="https://github.com/PipedreamHQ/pipedream/pull/21505">Migrate Adobe PDF Services extract actions to SDK v4</a></b>&nbsp;
@@ -72,6 +80,7 @@
   </tr>
 </table>
 
+<sub>APM (Agent Package Manager) is Microsoft's open-source package manager for AI agents, with 4.6k+ stars.</sub><br>
 <sub>Pipedream is an API integration platform, now part of Workday, with 11k+ stars and 1,000+ integrated apps.</sub>
 
 <br><br>
