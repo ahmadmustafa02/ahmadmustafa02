@@ -79,11 +79,18 @@
     </td>
   </tr>
   <tr>
-    <td align="center" width="80"><a href="https://github.com/imagine-art/imagine-js"><img src="assets/imagineart.png" width="48" alt="ImagineArt"></a></td>
+    <td align="center" width="80" rowspan="2"><a href="https://github.com/imagine-art/imagine-js"><img src="assets/imagineart.png" width="48" alt="ImagineArt"></a></td>
     <td>
       <b><a href="https://github.com/imagine-art/imagine-js/pull/19">Add listAll() to ImagineArt's official TypeScript SDK</a></b>&nbsp;
       <img src="https://img.shields.io/badge/merged-5b3fa8?style=for-the-badge&labelColor=1d1240&logo=github&logoColor=ffd1f0" alt="merged"><br>
       <sub>Developers can now loop over every generation, file, app and model without writing paging code. It loads each page only when needed, keeps filters on every page and stops cleanly when cancelled, with 12 new tests.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b><a href="https://github.com/imagine-art/imagine-js/pull/17">Make ImagineArt SDK timeouts stop on time</a></b>&nbsp;
+      <img src="https://img.shields.io/badge/merged-2a1a63?style=for-the-badge&labelColor=1d1240&logo=github&logoColor=ffd1f0" alt="merged"><br>
+      <sub>Fixed a bug where a stalled status check could keep a call open for about 3 minutes despite a 10-second limit. It now stops at the limit with a clear timeout error, across generations, apps and uploads.</sub>
     </td>
   </tr>
 </table>
