@@ -58,9 +58,9 @@
   <tr>
     <td align="center" width="80"><a href="https://github.com/microsoft/apm"><img src="https://github.com/microsoft.png" width="48" alt="Microsoft"></a></td>
     <td>
-      <b><a href="https://github.com/microsoft/apm/pull/7782">Fix misleading install advice in Microsoft APM</a></b>&nbsp;
+      <b><a href="https://github.com/microsoft/apm/pull/7782">Build smarter install recovery for Microsoft's AI agent package manager</a></b>&nbsp;
       <img src="https://img.shields.io/badge/merged-5b3fa8?style=for-the-badge&labelColor=1d1240&logo=github&logoColor=ffd1f0" alt="merged"><br>
-      <sub>When a package had changed after it was built, the install command told everyone to rebuild it, which only its author can do. Everyone else is now told how to get a clean copy and install it. Merged with unit and integration tests after several rounds of maintainer review.</sub>
+      <sub>Redesigned how APM guides users when a package fails its integrity check. It now detects whether you are the package's author and gives the right recovery steps, keeping your original install options. 1,000+ lines across 16 files, with unit and integration tests, merged after several rounds of maintainer review.</sub>
     </td>
   </tr>
   <tr>
