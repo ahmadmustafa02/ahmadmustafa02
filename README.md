@@ -78,10 +78,19 @@
       <sub>Added a new Jira action, which went through several rounds of maintainer review on security, performance, and documentation before it was merged.</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="80"><a href="https://github.com/imagine-art/imagine-js"><img src="assets/imagineart.png" width="48" alt="ImagineArt"></a></td>
+    <td>
+      <b><a href="https://github.com/imagine-art/imagine-js/pull/19">Add listAll() to ImagineArt's official TypeScript SDK</a></b>&nbsp;
+      <img src="https://img.shields.io/badge/merged-5b3fa8?style=for-the-badge&labelColor=1d1240&logo=github&logoColor=ffd1f0" alt="merged"><br>
+      <sub>Developers can now loop over every generation, file, app and model without writing paging code. It loads each page only when needed, keeps filters on every page and stops cleanly when cancelled, with 12 new tests.</sub>
+    </td>
+  </tr>
 </table>
 
 <sub>APM (Agent Package Manager) is Microsoft's open-source package manager for AI agents, with 4.6k+ stars.</sub><br>
-<sub>Pipedream is an API integration platform, now part of Workday, with 11k+ stars and 1,000+ integrated apps.</sub>
+<sub>Pipedream is an API integration platform, now part of Workday, with 11k+ stars and 1,000+ integrated apps.</sub><br>
+<sub>ImagineArt is an AI image and video platform. imagine-js is the official TypeScript SDK for its API.</sub>
 
 <br><br>
 
