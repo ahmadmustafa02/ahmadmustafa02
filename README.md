@@ -227,18 +227,6 @@
 
 <br>
 
-<!-- ================= CONTRIBUTION SNAKE (needs the snake.yml workflow) ================= -->
-<img src="assets/h-snake.svg" width="100%" alt="My Contribution Snake">
-<br>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmadmustafa02/ahmadmustafa02/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmadmustafa02/ahmadmustafa02/output/github-snake.svg">
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/ahmadmustafa02/ahmadmustafa02/output/github-snake.svg">
-  </picture>
-</p>
-
 <!-- ================= FOOTER WAVE ================= -->
 <p align="center">
   <img width="100%" src="assets/footer.svg" alt="Footer">
