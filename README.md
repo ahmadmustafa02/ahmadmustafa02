@@ -12,7 +12,8 @@
 
 <p align="center">
   I'm a product engineer who builds AI-powered products end to end, from the first sketch to a reliable production release.<br>
-  I work across the whole stack, from clean, fast interfaces to backends, LLM features and AI agents, and I care most about shipping things people actually use.
+  I work across the whole stack, from clean, fast interfaces to backends, LLM features and AI agents, and I care most about shipping things people actually use.<br>
+  I also contribute to open source, with merged pull requests at <a href="https://github.com/microsoft/apm/pull/7782">Microsoft</a>, <a href="https://github.com/meta/astryx/pull/15634">Meta</a>, <a href="https://github.com/PipedreamHQ/pipedream/pull/21505">Pipedream</a> and <a href="https://github.com/imagine-art/imagine-js/pull/19">ImagineArt</a>.
 </p>
 
 <p align="center">
