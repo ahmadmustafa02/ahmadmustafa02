@@ -64,6 +64,14 @@
     </td>
   </tr>
   <tr>
+    <td align="center" width="80"><a href="https://github.com/meta/astryx"><img src="https://github.com/meta.png" width="48" alt="Meta"></a></td>
+    <td>
+      <b><a href="https://github.com/meta/astryx/pull/15634">Fix a file upload bug in Meta's open-source design system</a></b>&nbsp;
+      <img src="https://img.shields.io/badge/merged-5b3fa8?style=for-the-badge&labelColor=1d1240&logo=github&logoColor=ffd1f0" alt="merged"><br>
+      <sub>Found and fixed a bug where the upload field looked empty but the app still held the old file, so people could submit a file they could no longer see. Merged with regression tests for single, multiple, empty and still-saving fields.</sub>
+    </td>
+  </tr>
+  <tr>
     <td align="center" width="80" rowspan="2"><a href="https://github.com/PipedreamHQ/pipedream"><img src="https://github.com/PipedreamHQ.png" width="48" alt="Pipedream"></a></td>
     <td>
       <b><a href="https://github.com/PipedreamHQ/pipedream/pull/21505">Migrate Adobe PDF Services extract actions to SDK v4</a></b>&nbsp;
@@ -96,6 +104,7 @@
 </table>
 
 <sub>APM (Agent Package Manager) is Microsoft's open-source package manager for AI agents, with 4.6k+ stars.</sub><br>
+<sub>Astryx is Meta's open-source React design system, with 38k+ stars. It powers 13,000+ apps inside Meta.</sub><br>
 <sub>Pipedream is an API integration platform, now part of Workday, with 11k+ stars and 1,000+ integrated apps.</sub><br>
 <sub>ImagineArt is an AI image and video platform. imagine-js is the official TypeScript SDK for its API.</sub>
 
