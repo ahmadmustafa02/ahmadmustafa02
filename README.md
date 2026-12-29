@@ -167,24 +167,6 @@
 
 <br>
 
-<img src="assets/h-research.svg" width="100%" alt="Research">
-<br>
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/ahmadmustafa02/ai-agent-dependency-vulns">Dependency Vulnerabilities in AI-Agent Pull Requests</a></b><br><br>
-      <sub>An empirical study of <b>17,727</b> merged pull requests. AI-agent changes were about twice as likely as human changes to introduce a known-vulnerable dependency (<b>odds ratio 2.06</b>, 95% CI 1.76–2.41).</sub>
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/ahmadmustafa02/cross-project-vulnerability-detection">Cross-Project Vulnerability Detection</a></b><br><br>
-      <sub>Classical ML models and CodeBERT, evaluated across <b>nine</b> open-source projects, measuring how well predictions and explanations hold up when the model moves to a new project.</sub>
-    </td>
-  </tr>
-</table>
-
-<br>
-
 <img src="assets/h-stack.svg" width="100%" alt="Tech Stack">
 <br>
 
