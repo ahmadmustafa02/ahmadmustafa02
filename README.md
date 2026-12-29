@@ -13,7 +13,7 @@
 <p align="center">
   I'm a product engineer who builds AI-powered products end to end, from the first sketch to a reliable production release.<br>
   I work across the whole stack, from clean, fast interfaces to backends, LLM features and AI agents, and I care most about shipping things people actually use.<br>
-  I also contribute to open source, with merged pull requests at <a href="https://github.com/microsoft/apm/pull/7782">Microsoft</a>, <a href="https://github.com/meta/astryx/pull/15634">Meta</a>, <a href="https://github.com/PipedreamHQ/pipedream/pull/21505">Pipedream</a> and <a href="https://github.com/imagine-art/imagine-js/pull/19">ImagineArt</a>.
+  I also contribute to open source, with merged pull requests at <a href="https://github.com/microsoft/apm/pull/7782">Microsoft</a>, <a href="https://github.com/NVIDIA/auto-ontology/pull/1305">NVIDIA</a>, <a href="https://github.com/meta/astryx/pull/15634">Meta</a>, <a href="https://github.com/PipedreamHQ/pipedream/pull/21505">Pipedream</a> and <a href="https://github.com/imagine-art/imagine-js/pull/19">ImagineArt</a>.
 </p>
 
 <p align="center">
@@ -65,6 +65,14 @@
     </td>
   </tr>
   <tr>
+    <td align="center" width="80"><a href="https://github.com/NVIDIA/auto-ontology"><img src="assets/nvidia.png" width="48" alt="NVIDIA"></a></td>
+    <td>
+      <b><a href="https://github.com/NVIDIA/auto-ontology/pull/1305">Make NVIDIA's Auto Ontology retry AI calls that time out</a></b>&nbsp;
+      <img src="https://img.shields.io/badge/merged-5b3fa8?style=for-the-badge&labelColor=1d1240&logo=github&logoColor=ffd1f0" alt="merged"><br>
+      <sub>Fixed a bug where one gateway timeout could end an AI call for good and leave a database table without a real description. The tool now retries it like other temporary errors, and its log no longer reports attempts that never happened. Merged with tests for both retried and non-retried errors.</sub>
+    </td>
+  </tr>
+  <tr>
     <td align="center" width="80"><a href="https://github.com/meta/astryx"><img src="https://github.com/meta.png" width="48" alt="Meta"></a></td>
     <td>
       <b><a href="https://github.com/meta/astryx/pull/15634">Fix a file upload bug in Meta's open-source design system</a></b>&nbsp;
@@ -105,6 +113,7 @@
 </table>
 
 <sub>APM (Agent Package Manager) is Microsoft's open-source package manager for AI agents, with 4.6k+ stars.</sub><br>
+<sub>Auto Ontology is NVIDIA's open-source tool that helps AI agents understand a company's data, with 21k+ stars.</sub><br>
 <sub>Astryx is Meta's open-source React design system, with 38k+ stars. It powers 13,000+ apps inside Meta.</sub><br>
 <sub>Pipedream is an API integration platform, now part of Workday, with 11k+ stars and 1,000+ integrated apps.</sub><br>
 <sub>ImagineArt is an AI image and video platform. imagine-js is the official TypeScript SDK for its API.</sub>
