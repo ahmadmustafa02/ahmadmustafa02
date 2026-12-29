@@ -29,11 +29,6 @@
 
 <table width="100%">
   <tr>
-    <td align="center" width="80"><a href="https://vynoralabs.live"><img src="assets/vynora.png" width="44" alt="Vynora Labs"></a></td>
-    <td width="1000"><b>Founder</b><br><sub><a href="https://vynoralabs.live">Vynora Labs</a></sub></td>
-    <td align="right" width="170"><sub>Jun 2026 – Present</sub></td>
-  </tr>
-  <tr>
     <td align="center" width="80"><img src="assets/placentek.png" width="44" alt="Placentek"></td>
     <td width="1000"><b>Product Engineer</b><br><sub>Placentek</sub></td>
     <td align="right" width="170"><sub>Jun 2026 – Present</sub></td>
