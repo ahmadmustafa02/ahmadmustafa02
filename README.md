@@ -13,7 +13,7 @@
 <p align="center">
   I'm a product engineer who builds AI-powered products end to end, from the first sketch to a reliable production release.<br>
   I work across the whole stack, from clean, fast interfaces to backends, LLM features and AI agents, and I care most about shipping things people actually use.<br>
-  I also contribute to open source, with merged pull requests at <a href="https://github.com/microsoft/apm/pull/7782">Microsoft</a>, <a href="https://github.com/NVIDIA/auto-ontology/pull/1305">NVIDIA</a>, <a href="https://github.com/meta/astryx/pull/15634">Meta</a>, <a href="https://github.com/PipedreamHQ/pipedream/pull/21505">Pipedream</a> and <a href="https://github.com/imagine-art/imagine-js/pull/19">ImagineArt</a>.
+  I also contribute to open source, with merged pull requests at <a href="https://github.com/microsoft/apm/pull/7782">Microsoft</a>, <a href="https://github.com/puppeteer/puppeteer/pull/16066">Google</a>, <a href="https://github.com/NVIDIA/auto-ontology/pull/1305">NVIDIA</a>, <a href="https://github.com/meta/astryx/pull/15634">Meta</a>, <a href="https://github.com/PipedreamHQ/pipedream/pull/21505">Pipedream</a> and <a href="https://github.com/imagine-art/imagine-js/pull/19">ImagineArt</a>.
 </p>
 
 <p align="center">
@@ -57,6 +57,14 @@
       <b><a href="https://github.com/microsoft/apm/pull/7782">Build smarter install recovery for Microsoft's AI agent package manager</a></b>&nbsp;
       <img src="https://img.shields.io/badge/merged-5b3fa8?style=for-the-badge&labelColor=1d1240&logo=github&logoColor=ffd1f0" alt="merged"><br>
       <sub>Redesigned how APM guides users when a package fails its integrity check. It now detects whether you are the package's author and gives the right recovery steps, keeping your original install options. 1,000+ lines across 16 files, with unit and integration tests, merged after several rounds of maintainer review.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="80"><a href="https://github.com/puppeteer/puppeteer"><img src="https://github.com/google.png" width="48" alt="Google"></a></td>
+    <td>
+      <b><a href="https://github.com/puppeteer/puppeteer/pull/16066">Make clicks land in the right spot in Google's Puppeteer</a></b>&nbsp;
+      <img src="https://img.shields.io/badge/merged-5b3fa8?style=for-the-badge&labelColor=1d1240&logo=github&logoColor=ffd1f0" alt="merged"><br>
+      <sub>Fixed a bug where Puppeteer dropped the fractions in padding, borders and margins. The error added up inside nested frames, so a click near the edge of a button could miss it. Element positions and sizes now match what Chrome reports, with new tests that fail without the fix.</sub>
     </td>
   </tr>
   <tr>
@@ -108,6 +116,7 @@
 </table>
 
 <sub>APM (Agent Package Manager) is Microsoft's open-source package manager for AI agents, with 4.6k+ stars.</sub><br>
+<sub>Puppeteer is Google's open-source tool for controlling Chrome and Firefox with code, with 96k+ stars.</sub><br>
 <sub>Auto Ontology is NVIDIA's open-source tool that helps AI agents understand a company's data, with 21k+ stars.</sub><br>
 <sub>Astryx is Meta's open-source React design system, with 38k+ stars. It powers 13,000+ apps inside Meta.</sub><br>
 <sub>Pipedream is an API integration platform, now part of Workday, with 11k+ stars and 1,000+ integrated apps.</sub><br>
