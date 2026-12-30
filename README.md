@@ -1,6 +1,6 @@
-<!-- ================= HEADER BANNER (animated, twinkling stars) ================= -->
+<!-- ================= HEADER BANNER (animated, astronaut and stars) ================= -->
 <p align="center">
-  <img width="100%" src="assets/banner-v3.svg" alt="Ahmad Mustafa banner">
+  <img width="100%" src="assets/banner-v4.svg" alt="Ahmad Mustafa banner">
 </p>
 
 <!-- ================= TYPING ANIMATION ================= -->
